@@ -1,0 +1,15 @@
+
+{
+    "geode": "v6.0.0",
+    "gd": {
+        "win": "2.2091",
+        "android": "2.2091",
+        "mac": "2.2091",
+        "ios": "2.2091"
+    },
+    "id": "customkeybindsrestored",
+    "name": "Custom Keybinds Restored",
+    "version": "v0.0.1",
+    "developer": "Lowtiernorvk2",
+    "description": "Restoring customizable keybinds for Geometry Dash."
+}
