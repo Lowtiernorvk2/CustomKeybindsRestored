@@ -1,0 +1,23 @@
+
+name: Build CustomKeybindsRestored
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+jobs:
+  build:
+    name: Build iOS
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: Build Geode Mod for iOS
+        uses: geode-sdk/build-geode-mod-docker@v1
+        with:
+          target: ios
+          upload: true
