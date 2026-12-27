@@ -1,0 +1,30 @@
+
+name: Build Custom Keybinds Restored
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+jobs:
+  build:
+    name: Build iOS
+    runs-on: macos-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Build Geode mod
+        id: build
+        uses: geode-sdk/build-geode-mod@main
+        with:
+          target: iOS
+          sdk: given
+
+      - name: Upload mod
+        uses: actions/upload-artifact@v4
+        with:
+          name: Custom-Keybinds-Restored-iOS
+          path: ${{ steps.build.outputs.build-output }}
